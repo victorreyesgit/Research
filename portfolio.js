@@ -51,6 +51,14 @@ window.PORTFOLIO = {
           "url": "https://victorreyesgit.github.io/knn_vs_epsilon/",
           "visible": true,
           "repo": "https://github.com/victorreyesgit/knn_vs_epsilon"
+        },
+        {
+          "title": "Balls of a disk-plus-segment measure",
+          "description": "A uniform disk in ℝ³ plus a stick through its centre, tilted by θ. Forward balls of mass p, reverse balls, and the normalised p-occurrence O/p on the disk and the stick. At the centre, as p → 0, O/p jumps from 1 to 3/2 when the stick becomes perpendicular.",
+          "details": "Three.js. Rotate, tap to place the point, exact value at the centre, PNG capture.",
+          "url": "https://victorreyesgit.github.io/disk-segment-balls/",
+          "visible": true,
+          "repo": "https://github.com/victorreyesgit/disk-segment-balls"
         }
       ]
     },
